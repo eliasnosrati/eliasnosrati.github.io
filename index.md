@@ -1,12 +1,46 @@
 <style>
-  @media screen and (min-width: 1100px) {
-    .wrapper {
-      width: 1040px;
-      max-width: 100%;
+  @media screen and (min-width: 961px) {
+    body {
+      margin: 0;
+      padding: 0 50px;
     }
 
-    .wrapper section {
-      width: calc(100% - 340px);
+    .wrapper {
+      width: 100%;
+      max-width: 1040px;
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0 auto;
+      padding: 40px 0;
+      box-sizing: border-box;
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      column-gap: 70px;
+      align-content: center;
+    }
+
+    .wrapper > header {
+      position: static;
+      float: none;
+      grid-column: 1;
+      grid-row: 1;
+    }
+
+    .wrapper > section {
+      position: static;
+      float: none;
+      width: auto;
+      padding: 0;
+      grid-column: 2;
+      grid-row: 1 / 3;
+      align-self: center;
+    }
+
+    .wrapper > footer {
+      position: static;
+      float: none;
+      grid-column: 1;
+      grid-row: 2;
     }
   }
 
@@ -31,8 +65,16 @@
     font-size: 18px;
     line-height: 1.55;
     margin: 0 0 1em;
-    text-align: left;
+    text-align: justify;
+    text-align-last: left;
+    text-justify: inter-word;
+    -webkit-hyphens: auto;
+    hyphens: auto;
     text-wrap: pretty;
+  }
+
+  .bio p:last-child {
+    margin-bottom: 0;
   }
 
   @media screen and (max-width: 600px) {

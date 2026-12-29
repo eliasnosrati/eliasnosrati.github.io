@@ -1,15 +1,26 @@
 <style>
+  @media screen and (min-width: 1100px) {
+    .wrapper {
+      width: 1040px;
+      max-width: 100%;
+    }
+
+    .wrapper section {
+      width: calc(100% - 340px);
+    }
+  }
+
   .bio {
-    text-align: justify;
-    hyphens: auto;
-    text-justify: inter-word;
-    text-wrap: pretty;
+    display: flow-root;
+    font-size: 18px;
+    line-height: 1.55;
+    color: #333;
   }
 
   .bio img {
     float: left;
     width: 30%;
-    max-width: 240px;
+    max-width: 220px;
     min-width: 160px;
     height: auto;
     border-radius: 12px;
@@ -17,6 +28,8 @@
   }
 
   .bio p {
+    font-size: 18px;
+    line-height: 1.55;
     margin: 0 0 1em;
     text-align: left;
     text-wrap: pretty;
@@ -28,11 +41,6 @@
       display: block;
       width: 55%;
       margin: 0 auto 24px;
-    }
-
-    .bio {
-      font-size: 17px;
-      line-height: 1.6;
     }
   }
 </style>

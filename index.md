@@ -1,11 +1,9 @@
 <style>
   .bio {
-    max-width: 950px;
-    margin: 70px auto 0;
-    display: flow-root;
-    font-size: 18px;
-    line-height: 1.65;
-    text-align: left;
+    text-align: justify;
+    hyphens: auto;
+    text-justify: inter-word;
+    text-wrap: pretty;
   }
 
   .bio img {
@@ -39,8 +37,8 @@
   }
 </style>
 
-<div class="bio">
-
+<div class="bio" lang="en-GB">
+  
   <img
     src="{{ '/img_2577-2.jpg' | relative_url }}"
     alt="Elias Nosrati"

@@ -11,8 +11,9 @@
     }
 
     .bio {
-      min-height: calc(60vh - 116px);
-      align-content: center;
+      min-height: 0;
+      padding-top: 215px;
+      align-content: start;
     }
   }
 

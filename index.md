@@ -5,8 +5,8 @@
   src="{{ '/img_2577-2.jpg' | relative_url }}"
   alt="Elias Nosrati"
   style="
-    max-width:200px;
-    width:25%;
+    max-width:240px;
+    width:30%;
     min-width:160px;
     height:auto;
     border-radius:12px;

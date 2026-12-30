@@ -135,7 +135,7 @@
 
   <p>
     I am a social scientist working at the University of Oslo and
-    the Fafo Institute for Labour and Social Research. Prior to
+    the Fafo Institute for Labour and Social Research. Before
     returning home to Oslo, I trained in social, political, and
     economic sciences at the University of Cambridge and was a
     Junior Research Fellow at the University of Oxford.

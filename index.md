@@ -58,7 +58,7 @@
   /* Biography */
   .bio {
     display: grid;
-    grid-template-columns: 28% minmax(0, 1fr);
+    grid-template-columns: 24% minmax(0, 1fr);
     column-gap: 30px;
     row-gap: 18px;
     align-items: start;
@@ -71,7 +71,7 @@
     grid-column: 1;
     grid-row: 1 / 3;
     width: 100%;
-    max-width: 240px;
+    max-width: 205px;
     height: auto;
     border-radius: 12px;
     margin: 6px 0 0;
@@ -93,9 +93,15 @@
   /* Mobile layout */
   @media screen and (max-width: 680px) {
     .wrapper header {
-      gap: 12px 24px;
+      gap: 16px 65px;
     }
 
+  @media screen and (min-width: 769px) {
+    .wrapper header h1 {
+        margin-right: 45px;
+      }
+    }
+    
     .wrapper header h1 {
       width: 100%;
     }
